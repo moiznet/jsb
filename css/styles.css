@@ -80,12 +80,21 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-bottom: 1px solid transparent;
 }
 .nav.is-scrolled {
-  background: rgba(255, 255, 255, .85);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
   padding-block: .7rem;
   border-bottom-color: var(--line);
 }
+/* Fondo desenfocado en una capa aparte: si se pone en .nav, el menú de celular
+   (position: fixed) queda encerrado dentro de la barra y se ve cortado */
+.nav::before {
+  content: "";
+  position: absolute; inset: 0; z-index: -2;
+  background: rgba(255, 255, 255, .85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  opacity: 0;
+  transition: opacity .3s;
+}
+.nav.is-scrolled::before { opacity: 1; }
 .nav-logo { font: 700 1.1rem var(--font); text-decoration: none; letter-spacing: .02em; }
 .nav-links { position: relative; display: flex; gap: .25rem; }
 .nav-links a {
