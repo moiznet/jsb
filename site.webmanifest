@@ -1,0 +1,22 @@
+{
+  "name": "Juan Sebastian Bernal · Portafolio",
+  "short_name": "JSB",
+  "description": "Desarrollador Full Stack Senior: Angular, React, Node.js, .NET/C# y PHP.",
+  "start_url": "./es/",
+  "display": "standalone",
+  "lang": "es-CO",
+  "background_color": "#ffffff",
+  "theme_color": "#375C6C",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

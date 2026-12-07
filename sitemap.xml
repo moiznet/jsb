@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://juanbernal.lat/es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juanbernal.lat/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juanbernal.lat/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juanbernal.lat/es/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://juanbernal.lat/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/aerocivil.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/asobancaria.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/campana-santos.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/carnedecerdo.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/cenal.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/customizale.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/datacenter-claro-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/datacenter-claro.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/flamingo.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/fna.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/fogacoop.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/inbounds.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/juanbernal.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/la-petala.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/pay-banlinea.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/region-pacifico.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/sistole-marcas-activas.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/taxislibres.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/visa-soccer-game.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://juanbernal.lat/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juanbernal.lat/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juanbernal.lat/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juanbernal.lat/es/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://juanbernal.lat/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/aerocivil.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/asobancaria.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/campana-santos.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/carnedecerdo.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/cenal.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/customizale.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/datacenter-claro-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/datacenter-claro.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/flamingo.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/fna.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/fogacoop.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/inbounds.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/juanbernal.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/la-petala.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/pay-banlinea.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/region-pacifico.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/sistole-marcas-activas.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/taxislibres.webp</image:loc></image:image>
+    <image:image><image:loc>https://juanbernal.lat/images/visa-soccer-game.webp</image:loc></image:image>
+  </url>
+</urlset>
