@@ -219,7 +219,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   position: absolute; top: clamp(1.5rem, 4vw, 3rem); left: 0;
   font: 700 clamp(5rem, 16vw, 14rem)/1 var(--font);
   letter-spacing: -.04em;
-  color: rgba(20, 24, 31, .03); /* relleno suave: sin contorno para que no se vean las líneas montadas */
+  color: rgba(20, 24, 31, .04); /* relleno suave: sin contorno para que no se vean las líneas montadas */
   white-space: nowrap;
   pointer-events: none;
   z-index: 0;
